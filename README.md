@@ -5,7 +5,7 @@ Projeto final da disciplina de Desenvolvimento Web: um portfólio pessoal respon
 
 Link do GitHub Pages
 
-- Site publicado: 
+- Site publicado: https://andersonflads.github.io/projetofinal/
 
 Descrição do Projeto
 
